@@ -1,0 +1,326 @@
+canonical_identifier: bkk:krp/KR3ep043/v1
+canonical_location: https://kanripo.org/bkk/KR3ep043/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 瘍科指南醫案
+  identifiers:
+    krp: KR3ep043
+  tags:
+    kr-categories: KR3ep
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep043.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ep043_000.yaml, hash: 'sha256:a88b8db5abd8229169825ceaa6d6309f5b76d1e3bf9b3dc9aba401583bf334fe'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ep043_000.markers.yaml, hash: 'sha256:e4324d1aad4fff447cd8fad14af4a92b0c269df3c7176452a89fd04628c4cc81'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 223
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 1329
+  label: 頭部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d4.h1s1
+    span:
+    - body
+    - 1329
+    - 1676
+  label: 鼻部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d5.h1s1
+    span:
+    - body
+    - 1676
+    - 2267
+  label: 耳部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d6.h1s1
+    span:
+    - body
+    - 2267
+    - 3330
+  label: 目部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d7.h1s1
+    span:
+    - body
+    - 3330
+    - 3548
+  label: 口部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d8.h1s1
+    span:
+    - body
+    - 3548
+    - 4753
+  label: 牙部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d9.h1s1
+    span:
+    - body
+    - 4753
+    - 5109
+  label: 舌部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d10.h1s1
+    span:
+    - body
+    - 5109
+    - 7109
+  label: 喉部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d11.h1s1
+    span:
+    - body
+    - 7109
+    - 8388
+  label: 面部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d12.h1s1
+    span:
+    - body
+    - 8388
+    - 11782
+  label: 項部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d13.h1s1
+    span:
+    - body
+    - 11782
+    - 11978
+  label: 肩部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d14.h1s1
+    span:
+    - body
+    - 11978
+    - 12595
+  label: 臂部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d15.h1s1
+    span:
+    - body
+    - 12595
+    - 13335
+  label: 胸乳部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d16.h1s1
+    span:
+    - body
+    - 13335
+    - 14171
+  label: 腹部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d17.h1s1
+    span:
+    - body
+    - 14171
+    - 14835
+  label: 腋部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d18.h1s1
+    span:
+    - body
+    - 14835
+    - 15070
+  label: 肋部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d19.h1s1
+    span:
+    - body
+    - 15070
+    - 19088
+  label: 背部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d20.h1s1
+    span:
+    - body
+    - 19088
+    - 19450
+  label: 腰部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d21.h1s1
+    span:
+    - body
+    - 19450
+    - 20081
+  label: 內癰部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d22.h1s1
+    span:
+    - body
+    - 20081
+    - 20172
+  label: 手足部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d23.h1s1
+    span:
+    - body
+    - 20172
+    - 21253
+  label: 下部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d24.h1s1
+    span:
+    - body
+    - 21253
+    - 22095
+  label: 臀部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d25.h1s1
+    span:
+    - body
+    - 22095
+    - 23563
+  label: 股部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d26.h1s1
+    span:
+    - body
+    - 23563
+    - 23906
+  label: 膝部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d27.h1s1
+    span:
+    - body
+    - 23906
+    - 24140
+  label: 脛部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d28.h1s1
+    span:
+    - body
+    - 24140
+    - 24192
+  label: 足部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d29.h1s1
+    span:
+    - body
+    - 24192
+    - 24936
+  label: 發無定處
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d30.h1s1
+    span:
+    - body
+    - 24936
+    - 25893
+  label: 疔部
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep043_jc_000-d31.h1s1
+    span:
+    - body
+    - 25893
+    - 26474
+  label: 梅瘡
+  type: section
+  level: 1
+hash: sha256:5ea8b65da91b3052abb4034d57c5f95f3fded26ac09925c0718d7468ce0a1799
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
