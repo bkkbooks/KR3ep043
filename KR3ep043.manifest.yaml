@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep043_000.yaml, hash: 'sha256:a88b8db5abd8229169825ceaa6d6309f5b76d1e3bf9b3dc9aba401583bf334fe'}
+  - {seq: 0, filename: KR3ep043_000.yaml, hash: 'sha256:2c4eaa0ee4cac427e7b328c65f3cf56807206ec36216f8d529367c605b25e746'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep043_000.markers.yaml, hash: 'sha256:e4324d1aad4fff447cd8fad14af4a92b0c269df3c7176452a89fd04628c4cc81'}
+  - {seq: 0, role: markers, filename: assets/KR3ep043_000.markers.yaml, hash: 'sha256:c553e967a98e0c77b333c12e238c17a7e81b5b48d7670ba5fa17bb749fa9b78e'}
 table_of_contents:
 - ref:
     seq: 0
@@ -320,7 +320,4 @@ table_of_contents:
   label: 梅瘡
   type: section
   level: 1
-hash: sha256:5ea8b65da91b3052abb4034d57c5f95f3fded26ac09925c0718d7468ce0a1799
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:8de1bc1a337a9eb675327d638a4de375ae481b0d217d061d2d918065dd562954
