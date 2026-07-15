@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ep043/v1
 canonical_location: https://kanripo.org/bkk/KR3ep043/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 瘍科指南醫案
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep043_000.yaml, hash: 'sha256:2c4eaa0ee4cac427e7b328c65f3cf56807206ec36216f8d529367c605b25e746'}
+  - {seq: 0, filename: KR3ep043_000.yaml, hash: 'sha256:688a3cd304127d87e3ac66ab08d4fda04257badab8e9c645f02f8e7907290570'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep043_000.markers.yaml, hash: 'sha256:c553e967a98e0c77b333c12e238c17a7e81b5b48d7670ba5fa17bb749fa9b78e'}
+  - {seq: 0, role: markers, filename: assets/KR3ep043_000.markers.yaml, hash: 'sha256:641561651a5d9a32a9fa193fcb787efaa5f558d0e9c8dc7fca6b1261289f758e'}
 table_of_contents:
 - ref:
     seq: 0
@@ -320,4 +320,7 @@ table_of_contents:
   label: 梅瘡
   type: section
   level: 1
-hash: sha256:8de1bc1a337a9eb675327d638a4de375ae481b0d217d061d2d918065dd562954
+hash: sha256:61d87c779dfd748f837bd6bc418833af00dfe279c6308239e1ea7da49408ffc5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
