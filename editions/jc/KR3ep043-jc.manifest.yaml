@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ep043_000-jc.yaml, hash: 'sha256:2c4eaa0ee4cac427e7b328c65f3cf56807206ec36216f8d529367c605b25e746'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep043_000-jc.markers.yaml, hash: 'sha256:f7bef3b229dd6c68f968066983e90af4aa8867a247a4814afb30a62903fb7217'}
+  - {seq: 0, role: markers, filename: assets/KR3ep043_000-jc.markers.yaml, hash: 'sha256:99a6e282bb2c73c3c1f689fc6db0b9b1de3b1e2b05daf6ff74eebfdbabe81eaf'}
 table_of_contents:
 - ref:
     seq: 0
@@ -320,4 +320,4 @@ table_of_contents:
   label: 梅瘡
   type: section
   level: 1
-hash: sha256:b6f5c085392bc1e4c4f33cd25d3f47f4ece4edbaade0e246652f964d7775385c
+hash: sha256:4d3dc72879d39aa54df077efabb7299a74b7a6d9c44a04b70d02b09686d96ad4

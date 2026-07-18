@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ep043_000.yaml, hash: 'sha256:688a3cd304127d87e3ac66ab08d4fda04257badab8e9c645f02f8e7907290570'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep043_000.markers.yaml, hash: 'sha256:641561651a5d9a32a9fa193fcb787efaa5f558d0e9c8dc7fca6b1261289f758e'}
+  - {seq: 0, role: markers, filename: assets/KR3ep043_000.markers.yaml, hash: 'sha256:76103da5c6543c89d11d4b081cd1dbc120f35ab1ec9aaafeb4bb84d16d0f9a48'}
 table_of_contents:
 - ref:
     seq: 0
@@ -320,7 +320,7 @@ table_of_contents:
   label: 梅瘡
   type: section
   level: 1
-hash: sha256:61d87c779dfd748f837bd6bc418833af00dfe279c6308239e1ea7da49408ffc5
+hash: sha256:3f68a413ec16562666e395ae591eca66d5405b2ac41a2443c05694f3b95c88aa
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
